@@ -1,1 +1,185 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aada · سياسة الخصوصية</title>
+  <style>
+    :root {
+      --bg: #0b1d22;
+      --surface: #102b31;
+      --surface-2: #16383f;
+      --text: #e9f6f4;
+      --muted: #a8c5c3;
+      --teal: #35c6b4;
+      --gold: #ffc857;
+      --border: rgba(53, 198, 180, 0.28);
+    }
 
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 32px 16px 56px;
+      background: radial-gradient(circle at 50% 0%, #17414a 0%, var(--bg) 58%);
+      color: var(--text);
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      line-height: 1.8;
+    }
+
+    main {
+      width: min(760px, 100%);
+      margin: 0 auto;
+    }
+
+    .brand {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 30px;
+      letter-spacing: 0.5px;
+    }
+
+    .brand .ar {
+      color: var(--gold);
+    }
+
+    .brand .en {
+      color: var(--teal);
+    }
+
+    .lang {
+      margin: 0 0 18px;
+      padding: 14px 18px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: rgba(16, 43, 49, 0.86);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+    }
+
+    .lang:target {
+      border-color: var(--gold);
+    }
+
+    .lang[lang="en"] {
+      direction: ltr;
+      text-align: left;
+    }
+
+    .updated {
+      margin: 0 0 4px;
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 23px;
+    }
+
+    .intro {
+      margin: 0 0 18px;
+      color: var(--muted);
+    }
+
+    .card {
+      margin-top: 12px;
+      padding: 16px 18px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface-2);
+    }
+
+    .card h3 {
+      margin: 0 0 6px;
+      color: var(--teal);
+      font-size: 16px;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--text);
+      font-size: 14px;
+    }
+
+    .switch {
+      text-align: center;
+      margin: 0 0 26px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .switch a {
+      color: var(--gold);
+      text-decoration: none;
+      border-bottom: 1px solid currentColor;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand">
+      <h1><span class="ar">قعدة</span> · <span class="en">Aada</span></h1>
+      <div class="switch"><a href="#en">English</a></div>
+    </div>
+
+    <section class="lang" id="ar" lang="ar" dir="rtl">
+      <p class="updated">آخر تحديث: 30 نوفمبر 2026</p>
+      <h2>سياسة الخصوصية</h2>
+      <p class="intro">نهتم بخصوصيتك. ده بيوضح إيه اللي بيحصل داخل التطبيق، وإيه اللي بيفضل على جهازك.</p>
+
+      <div class="card">
+        <h3>اللعب بدون إنترنت</h3>
+        <p>كل الألعاب بتشتغل بدون إنترنت. الأسئلة والكلمات والتحديات جوه التطبيق، واللعب نفسه مش محتاج أي اتصال. إجاباتك واختياراتك وأصواتك مش بتتبعت لأي جهة أثناء اللعب.</p>
+      </div>
+
+      <div class="card">
+        <h3>البيانات اللي بتفضل على جهازك</h3>
+        <p>أسماء اللاعبين بتتحفظ داخل التطبيق عشان متضطرش تكتبها كل مرة. الصور اللي بتختارها بتتحفظ في مساحة التطبيق على جهازك فقط. مفيش حسابات، ومفيش رفع للصور أو الأسماء على سيرفراتنا. لو حذفت التطبيق، البيانات دي بتتحذف معاه.</p>
+      </div>
+
+      <div class="card">
+        <h3>تحكمك في بياناتك</h3>
+        <p>تقدر تغير أسماء اللاعبين أو تمسحها من صفحة تجهيز اللعبة، وتقدر تمسح الصور من نفس الصفحة. كمان تقدر توقف الصوت من الإعدادات. لو عايز تمسح كل حاجة، امسح التطبيق من الجهاز.</p>
+      </div>
+
+      <div class="card">
+        <h3>الأطفال</h3>
+        <p>التطبيق مش موجه للأطفال بدون إشراف، وإحنا مش بنجمع بيانات شخصية من الأطفال عن قصد.</p>
+      </div>
+    </section>
+
+    <section class="lang" id="en" lang="en" dir="ltr">
+      <p class="updated">Last updated: 30 November 2026</p>
+      <h2>Privacy policy</h2>
+      <p class="intro">We care about your privacy. This page explains what happens inside the app and what stays on your device.</p>
+
+      <div class="card">
+        <h3>Playing offline</h3>
+        <p>All games work without an internet connection. Questions, words, and challenges are bundled in the app, and play itself needs no connection. Your answers, choices, and gestures are not sent anywhere during play.</p>
+      </div>
+
+      <div class="card">
+        <h3>Data stored on your device</h3>
+        <p>Player names are saved inside the app so you do not have to type them again. Photos you choose are stored only in the app storage on your device. There are no accounts, and names or photos are not uploaded to our servers. Deleting the app removes this data with it.</p>
+      </div>
+
+      <div class="card">
+        <h3>Your control</h3>
+        <p>You can change or clear player names and remove photos from the game setup screen. You can also turn off sounds in Settings. To remove everything, delete the app from your device.</p>
+      </div>
+
+      <div class="card">
+        <h3>Children</h3>
+        <p>This app is not directed at children without supervision, and we do not knowingly collect personal data from children.</p>
+      </div>
+
+      <div class="switch"><a href="#ar">العربية</a></div>
+    </section>
+  </main>
+</body>
+</html>
